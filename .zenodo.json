@@ -1,7 +1,7 @@
 {
   "upload_type": "dataset",
   "title": "東京大空襲延焼範囲（東京市） / Areas burned by the air raids on Tokyo in World War II (Tokyo City)",
-  "description": "<p>第二次世界大戦中の東京への空襲による焼失区域と、建物疎開などによる疎開区域を、「戰災燒失區域表示帝都近傍圖」から作成したデータです。</p><p>焼失区域と疎開区域を別々のレイヤーとして収録しています。</p><p>Areas burned by the air raids on Tokyo during World War II and areas cleared by building evacuation, digitized from a postwar map of war-damaged areas around Tokyo.</p><h4>出典資料 / Sources</h4><ul><li>「戰災燒失區域表示帝都近傍圖」（画像提供：国際日本文化研究センター）</li></ul>",
+  "description": "<p>第二次世界大戦中の東京への空襲による焼失区域と、建物疎開などによる疎開区域を、「戰災燒失區域表示帝都近傍圖」から作成したデータです。</p><p>焼失区域と疎開区域を別々のレイヤーとして収録しています。</p><p>原図をジオリファレンスしたGeoTIFFは、国際日本文化研究センターの特別利用許可にもとづく再配布のため利用条件が異なり、このデータセット（CC BY 4.0）には含めていません。災害復興GISデータアーカイブのサイトから、別の利用条件で配布しています。</p><p>Areas burned by the air raids on Tokyo during World War II and areas cleared by building evacuation, digitized from a postwar map of war-damaged areas around Tokyo.</p><h4>出典資料 / Sources</h4><ul><li>「戰災燒失區域表示帝都近傍圖」（画像提供：国際日本文化研究センター）</li></ul>",
   "creators": [
     {
       "name": "佐々木, 里菜",
