@@ -1,0 +1,38 @@
+{
+  "upload_type": "dataset",
+  "title": "東京大空襲延焼範囲（東京市） / Areas burned by the air raids on Tokyo in World War II (Tokyo City)",
+  "description": "<p>第二次世界大戦中の東京への空襲による焼失区域と、建物疎開などによる疎開区域を、「戰災燒失區域表示帝都近傍圖」から作成したデータです。</p><p>焼失区域と疎開区域を別々のレイヤーとして収録しています。</p><p>Areas burned by the air raids on Tokyo during World War II and areas cleared by building evacuation, digitized from a postwar map of war-damaged areas around Tokyo.</p><h4>出典資料 / Sources</h4><ul><li>「戰災燒失區域表示帝都近傍圖」（画像提供：国際日本文化研究センター）</li></ul>",
+  "creators": [
+    {
+      "name": "佐々木, 里菜",
+      "affiliation": "東京都立大学"
+    },
+    {
+      "name": "益邑, 明伸",
+      "affiliation": "東京都立大学"
+    }
+  ],
+  "license": "cc-by-4.0",
+  "keywords": [
+    "第二次世界大戦",
+    "東京大空襲",
+    "戦災",
+    "焼失区域",
+    "建物疎開",
+    "東京",
+    "GIS"
+  ],
+  "language": "jpn",
+  "communities": [
+    {
+      "identifier": "drgis-archive"
+    }
+  ],
+  "related_identifiers": [
+    {
+      "identifier": "https://masumura-lab.jp/dr_gis/datasets/drgis-1945-ww2-tokyo-firespread/",
+      "relation": "isDocumentedBy",
+      "resource_type": "other"
+    }
+  ]
+}
