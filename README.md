@@ -34,6 +34,13 @@
 | `drgis-1945-ww2-tokyo-firespread.gpkg` のレイヤー `firespread` / `drgis-1945-ww2-tokyo-firespread_firespread.geojson` | 焼失区域 | Polygon |
 | `drgis-1945-ww2-tokyo-firespread.gpkg` のレイヤー `evacuation` / `drgis-1945-ww2-tokyo-firespread_evacuation.geojson` | 疎開区域 | Polygon |
 
+### 別の条件で提供するファイル
+
+次のファイルは CC BY 4.0 ではなく、それぞれの利用条件で提供しています。リリースや Zenodo には含みません。
+
+- [WW2_FireSpreadAndEvacuationArea_Tokyo_20230505.tif](https://masumura-lab.jp/dr_gis/files/drgis-1945-ww2-tokyo-firespread/WW2_FireSpreadAndEvacuationArea_Tokyo_20230505.tif)（703 MB）：「戰災燒失區域表示帝都近傍圖」をジオリファレンスした画像（GeoTIFF）
+  - 利用条件：この画像は国際日本文化研究センターから特別利用の許可を得て再配布するものです。CC BY 4.0 の対象外です。利用にあたっては国際日本文化研究センターのウェブサイトの利用案内を確認してください。
+
 ## 元のデータ（出典資料）
 
 - 「戰災燒失區域表示帝都近傍圖」（画像提供：国際日本文化研究センター） https://lapis.nichibun.ac.jp/chizu/map_detail.php?id=001815885

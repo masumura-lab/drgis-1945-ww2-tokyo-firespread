@@ -58,7 +58,12 @@ attributes:
     type: string
     description: 原図の区分（"焼失区域" / "疎開区域"）
 
-extra_assets: []                # 原図のGeoTIFF（703MB）は日文研の特別利用許可による再配布のため含めない（さくらで別条件で配布、ユーザー決定 2026-12-10）
+extra_assets:                   # url のあるものは CC BY 4.0 外。さくら ~/www/dr_gis/files/ に置き、リリース・Zenodo には含めない
+  - name: WW2_FireSpreadAndEvacuationArea_Tokyo_20230505.tif
+    description: 「戰災燒失區域表示帝都近傍圖」をジオリファレンスした画像（GeoTIFF）
+    url: https://masumura-lab.jp/dr_gis/files/drgis-1945-ww2-tokyo-firespread/WW2_FireSpreadAndEvacuationArea_Tokyo_20230505.tif
+    size: "703 MB"
+    terms: この画像は国際日本文化研究センターから特別利用の許可を得て再配布するものです。CC BY 4.0 の対象外です。利用にあたっては国際日本文化研究センターのウェブサイトの利用案内を確認してください。
 related_maps: []
 related_publications: []
 keywords: [第二次世界大戦, 東京大空襲, 戦災, 焼失区域, 建物疎開, 東京, GIS]
