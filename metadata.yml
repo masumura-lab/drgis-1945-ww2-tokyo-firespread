@@ -1,0 +1,69 @@
+# 災害復興GISデータアーカイブ データセットのメタデータ
+# 現行サイト（masumura.ues.tmu.ac.jp/dr_gis）のダウンロードページの記載をもとに作成。
+
+id: drgis-1945-ww2-tokyo-firespread
+title:
+  ja: 東京大空襲延焼範囲（東京市）
+  en: Areas burned by the air raids on Tokyo in World War II (Tokyo City)
+description:
+  ja: |
+    第二次世界大戦中の東京への空襲による焼失区域と、建物疎開などによる疎開区域を、「戰災燒失區域表示帝都近傍圖」から作成したデータです。
+    焼失区域と疎開区域を別々のレイヤーとして収録しています。
+    原図をジオリファレンスしたGeoTIFFは、国際日本文化研究センターの特別利用許可にもとづく再配布のため利用条件が異なり、このデータセット（CC BY 4.0）には含めていません。災害復興GISデータアーカイブのサイトから、別の利用条件で配布しています。
+  en: |
+    Areas burned by the air raids on Tokyo during World War II and areas cleared by building evacuation, digitized from a postwar map of war-damaged areas around Tokyo.
+event: 1945-ww2
+regions: [東京市]
+period: "1944-1945"
+version: 1.0.0
+release_date: "2026-12-10"     # TODO: 実際の初回リリース日
+concept_doi: null
+
+creators:
+  - family_name: 佐々木
+    given_name: 里菜
+    affiliation: 東京都立大学
+  - family_name: 益邑
+    given_name: 明伸
+    affiliation: 東京都立大学
+contributors: []
+
+license: CC-BY-4.0
+citation_text: 「災害復興に関するGISデータアーカイブ」データ
+
+sources:
+  - text: 「戰災燒失區域表示帝都近傍圖」（画像提供：国際日本文化研究センター）
+    url: https://lapis.nichibun.ac.jp/chizu/map_detail.php?id=001815885
+method: |
+  国際日本文化研究センターからTIFF形式で提供された画像を、益邑明伸・佐々木里菜がジオリファレンスしてGeoTIFF形式に変換した（2023年5月）。
+  このラスタデータをもとに、佐々木里菜が焼失区域と疎開区域をトレースし、GeoJSON形式で作成した（2023年5月）。
+  2026年の移行時に座標系をJGD2011（EPSG:6668）にそろえ（疎開区域は元はWebメルカトル）、GISソフトが付けた列（OBJECTID・Shape_Length・Shape_Area）を除いて区分（category）の列を加えた。
+accuracy: |
+  原図のジオリファレンスとトレースによる位置誤差を含む。
+  自己交差などの不正なジオメトリ（焼失区域3件・疎開区域1件）は移行時に修正した。
+crs: 6668                       # JGD2011（地理座標）
+
+files:
+  - id: firespread
+    path: data/firespread.geojson
+    title: 焼失区域
+    geometry_type: Polygon
+  - id: evacuation
+    path: data/evacuation.geojson
+    title: 疎開区域
+    geometry_type: Polygon
+
+attributes:
+  - name: category
+    type: string
+    description: 原図の区分（"焼失区域" / "疎開区域"）
+
+extra_assets:                   # url のあるものは CC BY 4.0 外。さくら ~/www/dr_gis/files/ に置き、リリース・Zenodo には含めない
+  - name: WW2_FireSpreadAndEvacuationArea_Tokyo_20230505.tif
+    description: 「戰災燒失區域表示帝都近傍圖」をジオリファレンスした画像（GeoTIFF）
+    url: https://masumura-lab.jp/dr_gis/files/drgis-1945-ww2-tokyo-firespread/WW2_FireSpreadAndEvacuationArea_Tokyo_20230505.tif
+    size: "703 MB"
+    terms: この画像は国際日本文化研究センターから特別利用の許可を得て再配布するものです。CC BY 4.0 の対象外です。利用にあたっては国際日本文化研究センターのウェブサイトの利用案内を確認してください。
+related_maps: []
+related_publications: []
+keywords: [第二次世界大戦, 東京大空襲, 戦災, 焼失区域, 建物疎開, 東京, GIS]
