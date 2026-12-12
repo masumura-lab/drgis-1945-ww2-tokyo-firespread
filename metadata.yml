@@ -16,7 +16,7 @@ event: 1945-ww2
 regions: [東京市]
 period: "1944-1945"
 version: 1.0.0
-release_date: "2026-12-10"     # TODO: 実際の初回リリース日
+release_date: "2026-12-13"
 concept_doi: null
 
 creators:
